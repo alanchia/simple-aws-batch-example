@@ -1,0 +1,11 @@
+{
+  "jobDefinitionName": "hello-world-jobdef",
+  "type": "container",
+  "containerProperties": {
+    "image": "539247466787.dkr.ecr.ap-southeast-1.amazonaws.com/hello-world-batch:latest",
+    "vcpus": 1,
+    "memory": 512,
+    "command": ["cat", "/abc.txt"],
+    "jobRoleArn": "arn:aws:iam::539247466787:role/ecsTaskExecutionRole"
+  }
+}
