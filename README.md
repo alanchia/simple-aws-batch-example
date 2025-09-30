@@ -78,7 +78,7 @@ aws batch register-job-definition \
 ### Create job execution role 
 Create `batch-execution-policy.json` 
 
-```json 
+```bash 
 cat > batch-execution-policy.json <<EOF
 {
   "Version": "2012-10-17",
